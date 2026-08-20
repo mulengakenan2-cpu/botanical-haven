@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet "href="style.css">
+    <!-- Metadata Elements -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ken Car Dealers - Premium new and used vehicles.">
+    <meta name="author" content="Ken Car Dealers">
+    
+    <title>Ken the Car Dealer</title>
+ </head>
+<body style="font-family: Arial, sans-serif; margin: 40px; color: #333;">
+
+    <!-- Site Header and Navigation -->
+    <header id="top-header">
+        <h1>Ken the Car Dealers</h1>
+        <p><em>Your trusted partner on the road.</em></p>
+        
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#about" title="Read about our history">About Us</a></li>
+                <li><a href="#inventory" title="View our cars">Our Inventory</a></li>
+                <li><a href="#contact" title="Get in touch with us">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr style="border: 1px solid #ccc;">
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- About Section -->
+        <section id="about" class="content-section">
+            <h2>About Ken the Car Dealers</h2>
+            <p>Founded in <strong>2010</strong>, Ken Car Dealers has been providing top-tier vehicles to the community for over a decade. We specialize in both high-performance sports cars and reliable family sedans.</p>
+            
+            <blockquote cite="https://www.example.com/reviews">
+                "Ken the Car Dealers gave me the best price and the most honest service I've ever experienced in the auto industry." 
+                <br>— <cite>Maclean Mutawale, Satisfied Customer</cite>
+            </blockquote>
+        </section>
+
+        <!-- Inventory Section -->
+        <section id="inventory" class="content-section">
+            <h2>Featured Inventory</h2>
+            
+            <!-- Article for a specific featured item -->
+            <article>
+                <h3>2024 Speedster GT</h3>
+                
+                <figure style="text-align: center;">
+                    <!-- Placeholder image demonstrating image attributes -->
+                    <img src="https://via.placeholder.com/400x200.png?text=2024+Speedster+GT" alt="A sleek red 2024 Speedster GT parked on a showroom floor" width="400" height="200" loading="lazy">
+                    <figcaption>The all-new 2024 Speedster GT - Available now for a test drive.</figcaption>
+                </figure>
+                
+                <p>The Speedster GT combines luxury with unmatched track performance. Features include leather seating, advanced autopilot navigation, and a V8 engine.</p>
+            </article>
+
+            <br>
+
+            <!-- Data Table for Pricing -->
+            <h3>Current Pricing</h3>
+            <table border="1" cellpadding="10" cellspacing="0" summary="A table listing current car models, years, and prices.">
+                <thead style="background-color: #f4f4f4;">
+                    <tr>
+                        <th scope="col">Make & Model</th>
+                        <th scope="col">Year</th>
+                        <th scope="col">Starting Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Speedster GT</td>
+                        <td>2024</td>
+                        <td>k65,000</td>
+                    </tr>
+                    <tr>
+                        <td>Family Cruiser SUV</td>
+                        <td>2023</td>
+                        <td>k32,500</td>
+                    </tr>
+                    <tr>
+                        <td>EcoHatch Hybrid</td>
+                        <td>2024</td>
+                        <td>k24,000</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3" style="text-align: right;"><small>*Prices do not include tax, title, and dealership fees.</small></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="content-section">
+            <h2>Contact Our Sales Team</h2>
+            
+            <!-- Accessible Form -->
+            <form action="/submit-inquiry" method="POST" autocomplete="on">
+                <fieldset>
+                    <legend>Schedule a Test Drive</legend>
+                    
+                    <div style="margin-bottom: 10px;">
+                        <label for="IsaacKenanMulenga">IsaackenanMulenga:</label><br>
+                        <input type="text" id="fullName" name="fullName" placeholder="John Doe" required maxlength="100">
+                    </div>
+                    
+                    <div style="margin-bottom: 10px;">
+                        <label for="emailAddress">Email Address:</label><br>
+                        <input type="email" id="emailAddress" name="emailAddress" placeholder="john@example.com" required>
+                    </div>
+                    
+                    <div style="margin-bottom: 10px;">
+                        <label for="carInterest">Car of Interest:</label><br>
+                        <input type="text" id="carInterest" name="carInterest" value="Speedster GT" readonly>
+                    </div>
+                    
+                    <div style="margin-bottom: 10px;">
+                        <label for="message">Message/Questions:</label><br>
+                        <textarea id="message" name="message" rows="5" cols="40" required placeholder="Let us know what day works best for you..."></textarea>
+                    </div>
+                    
+                    <button type="submit" value="Submit">Send Inquiry</button>
+                    <button type="reset" value="Reset">Clear Form</button>
+                </fieldset>
+            </form>
+        </section>
+        
+    </main>
+
+    <hr style="border: 1px solid #ccc;">
+
+    <!-- Site Footer -->
+    <footer>
+        <address>
+            <strong>Ken Car Dealers</strong><br>
+            100 Auto Plaza Blvd<br>
+            Lusaka, Zambia<br>
+            Phone: <a href="tel:+260960793052">+260 960793052</a><br>
+            Email: <a href="mailto:sales@kenthecardealers.com">sales@kenthecardealers.com</a>
+        </address>
+        <p><small>&copy; 2026 Ken the Car Dealers. All rights reserved.</small></p>
+    </footer>
+
+</body>
+</html>
